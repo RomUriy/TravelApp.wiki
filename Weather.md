@@ -1,0 +1,1 @@
+On this screen you can see your current weather.
