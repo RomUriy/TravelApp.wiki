@@ -10,6 +10,6 @@ After that on this screen you can add event with exact destination where you wan
 
 ***
 
-And on this screan you can see that your event is added to your travel list. You can amend the event and of course tick the event as done.
+And on this screan you can see that your event is added to your travel list. You can amend or delete the event and of course tick the event as done.
 
 ![](https://github.com/RomUriy/TravelApp/blob/master/www/img/wiki/IMG_3027.png)
