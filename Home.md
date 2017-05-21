@@ -1,2 +1,2 @@
 # Welcome to the TravelApp wiki!
-From menu on right you can navigate to other pages where you can find information about using our application.
+By using menu located on the right part of the screen you can navigate to other pages where you can find information about our application.
