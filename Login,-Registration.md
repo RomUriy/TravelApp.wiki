@@ -1,4 +1,4 @@
-On this screen you can see the login/registration form of our application. For login or registration you must provide email and password.
+On this screen you can see the login/registration form of our application. To login or registrate you have to provide email and password.
 
 Also if you have already registrated you can reset the password.
 
@@ -7,7 +7,7 @@ Also if you have already registrated you can reset the password.
 
 ***
 
-And on this screen you can already entered to our application after sign in or sign up, just click **TRY THE APPLICATION!**
+After signing in or signing up you can see this screen where can just click **TRY THE APPLICATION!** and enter to our application.
 
 
 ![](https://github.com/RomUriy/TravelApp/blob/master/www/img/wiki/IMG_3019.png)
